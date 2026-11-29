@@ -6,5 +6,5 @@ Don't take inspo or copy my ponys pls!
 
 Check my main account for more information
 
-![image](<img width="462" height="200" alt="image" src="https://github.com/user-attachments/assets/978a4f7a-7796-49b6-8f16-6041d1a35921" />)
+![image](https://cdn.discordapp.com/attachments/1516331820361453652/1576490576034009188/-HnzcbCy9xXuCl2oKo3U23DtKJNNiC-wudky1qGmk-U.gif?ex=6b0d1cc3&is=6b0bcb43&hm=e18bc725b17fd8ef5c48f33aa4b1b6ddcd45d41823b4350dcd9a71a26ffd8a4b&)
 
